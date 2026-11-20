@@ -56,8 +56,8 @@ Durable project knowledge lives in `.scaffold/`. Orient with `/scaffold-status` 
 
 | Review | Reach for it when |
 |--------|-------------------|
-| `/systematic-debugging` | **DISCIPLINE** | Any bug or unexpected behaviour, BEFORE a fix is named |
-| `/test-integrity>` | **DISCIPLINE** | Writing or changing a test, or judging what a green suite is worth |
+| `/systematic-debugging` | **DISCIPLINE** | Any bug or unexpected behaviour, BEFORE a fix is named. Holds even when the skill is not loaded: no fix until you have written "the root cause is X because Y"; then a test that fails for that reason; then one fix where the bad value originates. A guard that hides a bad value is not a fix. Three failed fixes → stop and raise it as a design question. |
+| `/test-integrity` | **DISCIPLINE** | Writing or changing a test, or judging what a green suite is worth. Holds even when the skill is not loaded: name the bug that would make each test fail; derive expected values by hand, never from the code under test; confirm how many tests actually ran — a silent skip is a missing test. |
 | `/code-review` | Correctness bugs. Default to medium effort. Use high effort for riskier logic. Name the cost first. |
 | `/adversarial-review` | A risky approach before it's built, or built work needing independent challenge. Multi-model fan-out. Name the cost first. |
 | `/verify` | Behaviour matters. Open the page and drive the real inputs. Name the cost first. |
